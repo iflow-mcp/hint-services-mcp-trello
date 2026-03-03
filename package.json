@@ -1,5 +1,5 @@
 {
-  "name": "mcp-trello",
+  "name": "@iflow-mcp/hint-services-mcp-trello",
   "version": "0.4.0",
   "description": "A Model Context Protocol server for Trello",
   "license": "MIT",
@@ -10,10 +10,9 @@
       "bluesky": "https://bsky.app/profile/benhofferber.com"
     }
   },
-  "private": false,
   "type": "module",
   "bin": {
-    "mcp-trello": "build/index.js"
+    "iflow-mcp_hint-services-mcp-trello": "build/index.js"
   },
   "files": [
     "build"
